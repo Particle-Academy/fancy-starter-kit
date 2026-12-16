@@ -11,6 +11,55 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.1.135] - 2026-12-16
+
+### Security
+
+- Patch the Vite development server for
+  [GHSA-p4f5-76q4-ffq7](https://github.com/advisories/GHSA-p4f5-76q4-ffq7).
+  The advisory states: "Vite 8.3.7 and Vite 8.2.5 relies on the fix in
+  Rolldown 1.2.17". Vite 8.3.7 requires Rolldown `~1.2.18`; this lock resolves
+  1.2.19. The Vite minimum moves from `^8.2.0` to `^8.3.7`. Existing apps:
+  run `npm install --save-dev vite@^8.3.7` and verify `npm ls rolldown vite`
+  resolves patched versions. No application API changes.
+
+  Exact lockfile changes are below. All are in Vite's required or optional
+  dependency tree; no existing dependency crosses a major version, and no
+  unrelated package entry changes. The new WASI helpers are optional upstream
+  dependencies, including the explicitly recorded `@emnapi` beta versions.
+
+  | Installed package path (under node_modules/) | Before | After |
+  | --- | --- | --- |
+  | vite | 8.3.5 | 8.3.7 |
+  | rolldown | 1.2.15 | 1.2.19 |
+  | @oxc-project/types | 0.155.0 | 0.156.0 |
+  | postcss | 8.5.31 | 8.5.35 |
+  | @rolldown/binding-android-arm-eabi | 1.2.15 | 1.2.19 |
+  | @rolldown/binding-android-arm64 | 1.2.15 | 1.2.19 |
+  | @rolldown/binding-darwin-arm64 | 1.2.15 | 1.2.19 |
+  | @rolldown/binding-darwin-x64 | 1.2.15 | 1.2.19 |
+  | @rolldown/binding-freebsd-x64 | 1.2.15 | 1.2.19 |
+  | @rolldown/binding-linux-arm-gnueabihf | 1.2.15 | 1.2.19 |
+  | @rolldown/binding-linux-arm64-gnu | 1.2.15 | 1.2.19 |
+  | @rolldown/binding-linux-arm64-musl | 1.2.15 | 1.2.19 |
+  | @rolldown/binding-linux-ppc64-gnu | 1.2.15 | 1.2.19 |
+  | @rolldown/binding-linux-s390x-gnu | 1.2.15 | 1.2.19 |
+  | @rolldown/binding-linux-x64-gnu | 1.2.15 | 1.2.19 |
+  | @rolldown/binding-linux-x64-musl | 1.2.15 | 1.2.19 |
+  | @rolldown/binding-openharmony-arm64 | 1.2.15 | 1.2.19 |
+  | @rolldown/binding-win32-arm64-msvc | 1.2.15 | 1.2.19 |
+  | @rolldown/binding-win32-x64-msvc | 1.2.15 | 1.2.19 |
+  | @rolldown/binding-wasm32-wasi | absent | 1.2.19 |
+  | @emnapi/core | absent | 2.0.0-beta.2 |
+  | @emnapi/core/node_modules/tslib | absent | 2.9.1 |
+  | @emnapi/runtime | absent | 2.0.0-beta.2 |
+  | @emnapi/runtime/node_modules/tslib | absent | 2.9.1 |
+  | @emnapi/wasi-threads | absent | 2.2.0 |
+  | @emnapi/wasi-threads/node_modules/tslib | absent | 2.9.1 |
+  | @napi-rs/wasm-runtime | absent | 1.2.6 |
+  | @tybys/wasm-util | absent | 0.10.5 |
+  | @tybys/wasm-util/node_modules/tslib | absent | 2.9.1 |
+
 ## [1.1.134] - 2026-11-25
 
 ### Changed
