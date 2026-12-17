@@ -11,10 +11,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.1.136] - 2026-12-17
+
 ### Security
 
 - Patch inherited Guzzle 7.15.2 to 7.19.1 for GHSA-jxpx-53gf-mvvw, with its required PSR-7 2.13.0 to 2.13.8 and promises 2.5.1 to 2.6.2 updates. New apps inherit the patched lock; existing apps can update exactly `guzzlehttp/guzzle guzzlehttp/psr7 guzzlehttp/promises` without widening manifest ranges.
-
 
 ## [1.1.135] - 2026-12-16
 
