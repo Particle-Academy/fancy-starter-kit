@@ -11,6 +11,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Security
+
+- Refresh Symfony Serializer 8.1.11 to 8.1.15 so adding packages can resolve the newer HTTP Kernel security releases instead of keeping an incompatible serializer locked. Only Serializer moves in the lock; existing apps can run `composer update symfony/serializer` without changing manifest ranges.
+
+
 ## [1.1.136] - 2026-12-17
 
 ### Security
