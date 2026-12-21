@@ -11,6 +11,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- `@particle-academy/react-fancy` 6.30.0 to 6.33.0. `color` props accept the intents `accent`, `info`, `success`, `warning` and `danger`, and the components read theme tokens (`--fancy-p-<scale>-<shade>`) with the same colours as fallbacks, so pages look the same until a theme sets one. **Nothing to do** in an existing app; run `npm update @particle-academy/react-fancy` to get it.
+
 ### Security
 
 - Refresh Symfony Serializer 8.1.11 to 8.1.15 so adding packages can resolve the newer HTTP Kernel security releases instead of keeping an incompatible serializer locked. Only Serializer moves in the lock; existing apps can run `composer update symfony/serializer` without changing manifest ranges.
