@@ -11,9 +11,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.1.137] - 2026-12-21
+
 ### Changed
 
 - `@particle-academy/react-fancy` 6.30.0 to 6.33.0. `color` props accept the intents `accent`, `info`, `success`, `warning` and `danger`, and the components read theme tokens (`--fancy-p-<scale>-<shade>`) with the same colours as fallbacks, so pages look the same until a theme sets one. **Nothing to do** in an existing app; run `npm update @particle-academy/react-fancy` to get it.
+
+### Fixed
+
+- `npm run dev` no longer reloads the page after every request. Inertia DevTools writes a file to `storage/inertia-devtools` on each local request, Tailwind scanned it as a source, and Vite answered with a full reload, so pages loaded twice and flashed errors (a wrong password) disappeared. **In an existing app,** add `'**/storage/inertia-devtools/**'` to `server.watch.ignored` in `vite.config.js`.
 
 ### Security
 
