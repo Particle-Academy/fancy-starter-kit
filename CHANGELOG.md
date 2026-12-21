@@ -11,6 +11,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.1.138] - 2026-12-21
+
+### Security
+
+- Patch every locked PHP package that `composer audit` reports: Laravel 13.48.0, Fortify 1.45.0, Symfony HTTP Foundation, Mime and Error Handler 8.2.2, Symfony HTTP Kernel, Mailer and Routing 8.1.15, WebAuthn 5.3.19 with its COSE, CBOR and PKI libraries, Commonmark 2.10.15, Carbon 3.16.0, phpdotenv 5.8.1 and Pint 1.33.0. They include high and critical advisories, such as CVE-2026-149603, where a crafted upload could point at a file on the server. No version range changed. **In an existing app,** run `composer audit`, then `composer update` for the packages it lists with `--with-all-dependencies`.
+
 ## [1.1.137] - 2026-12-21
 
 ### Changed
