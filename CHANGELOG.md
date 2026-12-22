@@ -13,6 +13,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [1.1.139] - 2026-12-22
 
+### Security
+
+- The lockfile moves es-toolkit, which Inertia brings in, to 1.54.0
+  (GHSA-mc5p-3gj7-h877). The flaw is in its `template` function, which nothing
+  in this kit calls. Existing apps: run `npm update es-toolkit`.
+
 ### Changed
 
 - A new app installs `@particle-academy/fancy-echarts` 6.4.0. Existing apps: run
