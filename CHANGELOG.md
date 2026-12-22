@@ -11,6 +11,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.1.139] - 2026-12-22
+
+### Changed
+
+- A new app installs `@particle-academy/fancy-echarts` 6.4.0. Existing apps: run
+  `npm update @particle-academy/fancy-echarts`.
+
 ## [1.1.138] - 2026-12-21
 
 ### Security
