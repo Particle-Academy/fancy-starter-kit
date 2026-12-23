@@ -11,6 +11,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.1.141] - 2026-12-23
+
+### Changed
+
+- The lockfile moves react-fancy to 6.33.1, where a date in DatePicker's view
+  mode shows the right day west of Greenwich, and fancy-screens to 0.7.2, where
+  `useRegisterStore` can no longer re-render forever. Existing apps: run
+  `npm update @particle-academy/react-fancy @particle-academy/fancy-screens`.
+
 ## [1.1.140] - 2026-12-23
 
 ### Security
