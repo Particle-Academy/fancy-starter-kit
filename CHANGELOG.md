@@ -11,6 +11,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.1.140] - 2026-12-23
+
+### Security
+
+- The lockfile moves league/commonmark to 2.11.1 (GHSA-3jp3-hwvj-8g9p): crafted
+  Markdown could use up a site's memory. Existing apps: run
+  `composer update league/commonmark`.
+
 ## [1.1.139] - 2026-12-22
 
 ### Security
