@@ -26,6 +26,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   (GHSA-m597-c24f-qfh7): an app with an empty or leaked `APP_KEY` could be made
   to unserialize untrusted data. Existing apps: run
   `composer update laravel/serializable-closure`.
+- The lockfile moves spomky-labs/pki-framework to 1.6.5
+  (GHSA-p4fv-3wh4-fgcj): a crafted certificate chain could take several seconds
+  to check. Existing apps: run `composer update spomky-labs/pki-framework`.
 
 ## [1.1.140] - 2026-12-23
 
