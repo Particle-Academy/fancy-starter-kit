@@ -11,6 +11,18 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.1.142] - 2026-12-24
+
+### Security
+
+- react-fancy moves to 6.33.2, and the kit now requires at least that version.
+  With server rendering on, which is this kit's default, earlier versions sent
+  rich text (`ContentRenderer`, `Editor`, `renderMarkdown`, `sanitizeHtml`) to
+  the browser without cleaning it, so text written by a user or an agent could
+  run code in a visitor's page. **Existing apps should update now:** run
+  `npm update @particle-academy/react-fancy`, check that 6.33.2 or later is
+  installed, then rebuild both the client and the SSR bundle.
+
 ## [1.1.141] - 2026-12-23
 
 ### Changed
