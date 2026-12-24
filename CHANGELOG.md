@@ -11,6 +11,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.1.143] - 2026-12-24
+
+### Fixed
+
+- The lockfile moves react-fancy to 6.33.3: a tooltip could stay on screen for
+  good after a quick press on its button. **An app you already made does not
+  change by itself:** run `npm update @particle-academy/react-fancy` there and
+  rebuild. The minimum version is unchanged.
+
 ## [1.1.142] - 2026-12-24
 
 ### Security
