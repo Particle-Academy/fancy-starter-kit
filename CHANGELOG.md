@@ -11,6 +11,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.1.147] - 2026-12-26
+
+### Changed
+
+- The lockfile moves fancy-screens to 0.7.3: the "unknown component" notice can
+  be read under a dark theme, and the active thumbnail ring follows your accent
+  colour. **An app you already made does not change by itself:** run
+  `npm update @particle-academy/fancy-screens` there if you want it.
+
 ## [1.1.146] - 2026-12-26
 
 ### Security
