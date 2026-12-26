@@ -11,6 +11,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.1.145] - 2026-12-26
+
+### Changed
+
+- The lockfile moves react-fancy to 6.34.0: a `<Badge>` with no `color` now
+  follows your theme instead of a fixed grey. **An app you already made does
+  not change by itself:** run `npm update @particle-academy/react-fancy` there
+  and rebuild. The minimum version is unchanged.
+
 ## [1.1.144] - 2026-12-26
 
 ### Fixed
