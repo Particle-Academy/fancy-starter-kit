@@ -11,6 +11,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.1.146] - 2026-12-26
+
+### Security
+
+- The lockfile moves Carbon to 3.17.0, which fixes two denial-of-service
+  advisories (GHSA-5cvh-686p-h46c, medium, and GHSA-3hfg-7jjg-93f8, low): a very
+  long date or duration string could keep the CPU busy. **An app you already
+  made does not change by itself:** run `composer update nesbot/carbon` there.
+  Setting only the hour, minute or second on a date now keeps its microseconds.
+
 ## [1.1.145] - 2026-12-26
 
 ### Changed
