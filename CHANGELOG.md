@@ -11,6 +11,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.1.144] - 2026-12-26
+
+### Fixed
+
+- The lockfile moves fancy-pwa to 0.2.1: the page reloaded about a second into
+  a first visit and lost anything typed into a form. **An app you already made
+  does not change by itself:** run `npm update @particle-academy/fancy-pwa`
+  there and rebuild. The minimum version is unchanged.
+
 ## [1.1.143] - 2026-12-24
 
 ### Fixed
