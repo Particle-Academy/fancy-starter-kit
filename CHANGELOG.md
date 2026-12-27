@@ -11,6 +11,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.1.149] - 2026-12-27
+
+### Fixed
+
+- The lockfile moves react-fancy to 6.35.0: closing a `Modal` or `Drawer` gives the
+  focus back to the button that opened it, and open lists have names for screen
+  readers. **An app you already made does not change by itself:** run
+  `npm update @particle-academy/react-fancy` there. In a `Select` with a search
+  field, that field is now next to the `role="listbox"`, no longer inside it.
+
 ## [1.1.148] - 2026-12-26
 
 ### Security
