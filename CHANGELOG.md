@@ -11,6 +11,20 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.1.150] - 2026-12-27
+
+### Fixed
+
+- The lockfile moves react-fancy to 6.35.1: a tooltip arrow points at its element when
+  the bubble was moved to stay in the window, and a long title no longer pushes the
+  close button out of a `Modal`, `Drawer` or `MobileMenu` flyout. **An app you already
+  made does not change by itself:** run `npm update @particle-academy/react-fancy` there.
+- The lockfile moves fancy-pwa to 0.3.1: its Vite plugin builds on Vite 8 without
+  esbuild, and one missing file no longer stops a service worker from installing. Offline
+  pages now answer page loads only, never a script or image request. The
+  kit itself does not build a service worker. In an app of your own that uses the plugin,
+  read its changelog, then run `npm install @particle-academy/fancy-pwa@latest`.
+
 ## [1.1.149] - 2026-12-27
 
 ### Fixed
