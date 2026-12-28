@@ -11,6 +11,20 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.1.152] - 2026-12-28
+
+### Security
+
+- The lockfile moves egulias/email-validator to 4.0.6 (PKSA-drj8-zmg7-q2hs, high). The
+  `email` rule accepted any text after a bracketed address such as `ada@[127.0.0.1]`.
+  Laravel itself already refused line breaks there. **An app you already made does not
+  change by itself:** run
+  `composer update egulias/email-validator doctrine/lexer symfony/polyfill-intl-idn` there.
+- The lockfile moves league/commonmark to 2.12.0 (PKSA-xfng-ksst-nh51 and
+  PKSA-pfdn-kcbw-n4m7, medium): crafted Markdown could use up memory or make the server
+  fetch without limit. The kit's own pages take no Markdown from visitors. In an app you
+  already made, run `composer update league/commonmark`.
+
 ## [1.1.151] - 2026-12-28
 
 ### Changed

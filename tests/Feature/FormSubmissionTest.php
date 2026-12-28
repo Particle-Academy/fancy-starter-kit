@@ -130,6 +130,18 @@ test('register form: POST /register creates the user and lands on the dashboard'
     $this->assertDatabaseHas('users', ['email' => 'grace@example.test']);
 });
 
+test('register form: text after a bracketed address is refused', function () {
+    // egulias/email-validator up to 4.0.4 ignored everything after the closing bracket.
+    $this->post('/register', [
+        'name' => 'Grace Hopper',
+        'email' => 'grace@[127.0.0.1]anything',
+        'password' => 'password123',
+        'password_confirmation' => 'password123',
+    ])->assertSessionHasErrors('email');
+
+    $this->assertGuest();
+});
+
 test('forgot-password form: POST /forgot-password sends the reset link', function () {
     Notification::fake();
     $user = User::factory()->create();
