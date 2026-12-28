@@ -11,6 +11,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.1.153] - 2026-12-28
+
+### Security
+
+- The lockfile moves egulias/email-validator from 4.0.6 to 4.0.7 (PKSA-q5t3-8g8c-p7t9,
+  high). Its parser accepted a line break hidden in a quoted name, a comment or a bracketed
+  address, which could reach the mail server as a command. Laravel's `email` rule already
+  refused these addresses, so the kit's own forms were not open to it. **An app you already
+  made does not change by itself:** run `composer update egulias/email-validator` there and
+  check that you get 4.0.7. `composer audit` reports 4.0.6 as safe, but it is not.
+
 ## [1.1.152] - 2026-12-28
 
 ### Security
