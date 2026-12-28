@@ -11,6 +11,24 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.1.154] - 2026-12-28
+
+### Added
+
+- **People who have your app open are asked to refresh after you deploy a new
+  build.** `app.tsx` turns on `appUpdate` in `setupFancyApp`. It needs no setup and
+  is off in dev. **An app you already made does not change by itself:** run
+  `npm install @particle-academy/fancy-inertia@latest` and add
+  `appUpdate: { enabled: import.meta.env.PROD }` to the `setupFancyApp` call.
+- The README, `AGENTS.md` and `app.tsx` point to the optional
+  `@particle-academy/fancy-whats-new`, which shows your new features once after that
+  refresh. It is not installed for you.
+
+### Changed
+
+- fancy-inertia `>=0.16.2`: with older versions the notice broke hydration when SSR
+  is on.
+
 ## [1.1.153] - 2026-12-28
 
 ### Security

@@ -35,5 +35,20 @@ createInertiaApp({
     // hydrateRoot vs createRoot. `appRoot: false` keeps the root lean (just our
     // providers; charts load and register on demand in components/Chart.tsx); set it to `{}` to
     // mount the full FancyAppRoot (Toast + ScreenSystem) instead.
-    setup: ({ App, props, el }) => setupFancyApp({ el, App, props, providers, appRoot: false }),
+    //
+    // `appUpdate` asks people who have the app open to refresh after you deploy
+    // a new build. Off in dev, where Vite reloads the page itself.
+    //
+    // Optional: `npm install @particle-academy/fancy-whats-new` works with it and
+    // shows your new features once after that refresh. Mount `WhatsNew` from
+    // `@particle-academy/fancy-inertia/whats-new`; README, "New versions".
+    setup: ({ App, props, el }) =>
+        setupFancyApp({
+            el,
+            App,
+            props,
+            providers,
+            appRoot: false,
+            appUpdate: { enabled: import.meta.env.PROD },
+        }),
 });

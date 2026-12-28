@@ -99,6 +99,26 @@ Fancy Dev Kit rule that every third-party dependency has been maintained within 
 last three months. If you would rather use it anyway, `composer require --dev
 fakerphp/faker` brings `fake()` back and nothing in the kit needs to change.
 
+## New versions
+
+After you deploy a new build, people who still have the app open see a small
+"refresh" notice. It is `appUpdate` in `resources/js/app.tsx`, from
+`@particle-academy/fancy-app-update` through `fancy-inertia`. It needs no setup,
+and it is off while you run `npm run dev`.
+
+**Optional: also show what is new.** `@particle-academy/fancy-whats-new` works
+with it: after the refresh it shows your new features once, as cards.
+
+```bash
+npm install @particle-academy/fancy-whats-new
+```
+
+Mount `<WhatsNew>` from `@particle-academy/fancy-inertia/whats-new` in the
+`providers` of both `app.tsx` and `ssr.tsx`. Give it a `load(since)` that returns
+your release notes, and a `seenUrl` to remember on the account what each
+signed-in person has seen. Details:
+https://ui.particle.academy/packages/fancy-whats-new
+
 ## SSR
 
 Inertia SSR is **wired but off by default** — a fresh install renders

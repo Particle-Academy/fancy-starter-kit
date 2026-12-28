@@ -88,6 +88,16 @@ It covers only the formatters this app uses. When a factory needs another kind
 of value, add a public method to `database/factories/Support/FakeData.php` with
 a test in `tests/Unit/FakeDataTest.php`, rather than installing Faker.
 
+## New versions of the app
+
+`appUpdate` in `resources/js/app.tsx` asks people who have the app open to
+refresh after a deploy. Keep it on. It is off in dev.
+
+To also show people what changed, use the optional
+`@particle-academy/fancy-whats-new` rather than building your own: install it and
+mount `WhatsNew` from `@particle-academy/fancy-inertia/whats-new` in the
+`providers` of both `app.tsx` and `ssr.tsx`.
+
 ## Adding Fancy components
 
 Use the registry-backed CLI rather than copying components from package source:
