@@ -29,6 +29,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - fancy-inertia `>=0.16.2`: with older versions the notice broke hydration when SSR
   is on.
 
+### Security
+
+- The lockfile moves nette/utils from 4.1.5 to 4.1.7 (PKSA-n1cr-865k-z8y6, low): very long
+  text could make its slug function slow. The kit's own code does not call it.
+
 ## [1.1.153] - 2026-12-28
 
 ### Security
