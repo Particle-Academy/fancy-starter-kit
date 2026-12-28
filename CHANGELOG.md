@@ -11,6 +11,22 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.1.151] - 2026-12-28
+
+### Changed
+
+- The lockfile moves react-fancy to 6.36.0: `null` in chart data is a gap, not 0. The
+  kit's own pages need no change. **An app you already made does not change by itself:**
+  read "May need a change in your app" in react-fancy's changelog, then run
+  `npm update @particle-academy/react-fancy` there.
+
+### Fixed
+
+- The lockfile moves fancy-inertia to 0.16.1: with reduced motion turned on,
+  `FancyPageTransition` no longer leaves the old page on top of the new one, and going
+  back during a transition no longer leaves the old page in the document. In an app you
+  already made, run `npm update @particle-academy/fancy-inertia`.
+
 ## [1.1.150] - 2026-12-27
 
 ### Fixed
