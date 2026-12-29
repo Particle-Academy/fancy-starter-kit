@@ -11,6 +11,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.1.156] - 2026-12-28
+
+### Changed
+
+- react-fancy `>=6.38.1`: a right-click menu (`ContextMenu`) with submenus scrolls when
+  it is taller than the window, and a submenu opens in the same place every time. **An app
+  you already made does not change by itself:** run
+  `npm install @particle-academy/react-fancy@latest` there.
+
 ## [1.1.155] - 2026-12-28
 
 ### Changed
