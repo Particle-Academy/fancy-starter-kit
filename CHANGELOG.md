@@ -11,6 +11,19 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.1.155] - 2026-12-28
+
+### Changed
+
+- react-fancy `>=6.38.0`. **Modals and popovers now scroll by themselves.** A long form
+  in a `Modal` was cut off at the bottom of the window when a `<form>` wrapped the body and
+  footer; the body now scrolls and the header and footer stay in view. A popover or dropdown
+  taller than the window scrolls too. You add nothing. **An app you already made does not
+  change by itself:** run `npm install @particle-academy/react-fancy@latest` there, and
+  remove any scroll wrapper or `max-height` you added around a dialog's content.
+- That release also has `Popover.Anchor`, for a message beside a control that does its own
+  work.
+
 ## [1.1.154] - 2026-12-28
 
 ### Added
