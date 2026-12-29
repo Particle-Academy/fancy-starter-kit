@@ -11,6 +11,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.1.157] - 2026-12-29
+
+### Changed
+
+- New apps install fancy-file-commons 0.5.1 (react-fancy uses it): comparing two large
+  files needs far less memory, with the same result. **An app you already made does not
+  change by itself:** run `npm update @particle-academy/fancy-file-commons` there.
+
 ## [1.1.156] - 2026-12-28
 
 ### Changed
