@@ -11,6 +11,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.1.159] - 2026-12-30
+
+### Changed
+
+- react-fancy `>=6.39.1`: the `Editor` no longer freezes on a text with a very long run of
+  blank lines, and an image inside a link in chat text shows as that link's text.
+  **An app you already made does not change by itself:** run
+  `npm install @particle-academy/react-fancy@latest` there.
+
 ## [1.1.158] - 2026-12-30
 
 ### Security
