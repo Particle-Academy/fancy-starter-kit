@@ -11,6 +11,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.1.158] - 2026-12-30
+
+### Security
+
+- react-fancy `>=6.39.0`. `ChatThread` and `ChatMessage` show untrusted Markdown under a
+  strict list: images become links with their address visible, nothing loads by itself,
+  and inline styles are left out. **If your app shows text from people or from an AI
+  model with these components, update it too; an app you already made does not change by
+  itself:** run `npm install @particle-academy/react-fancy@latest` there. For
+  `ContentRenderer`, pass `sanitize={CHAT_CONTENT_POLICY}` for such text.
+
 ## [1.1.157] - 2026-12-29
 
 ### Changed
