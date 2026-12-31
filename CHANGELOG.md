@@ -11,6 +11,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.1.160] - 2026-12-30
+
+### Changed
+
+- react-fancy `>=6.39.2`: a sidebar item keeps the `title` you give it, for example to say
+  why it is locked. **An app you already made does not change by itself:** run
+  `npm install @particle-academy/react-fancy@latest` there.
+
 ## [1.1.159] - 2026-12-30
 
 ### Changed
