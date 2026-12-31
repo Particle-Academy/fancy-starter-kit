@@ -11,6 +11,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.1.162] - 2026-12-31
+
+### Fixed
+
+- react-fancy `>=6.39.5`: when an app puts text into the chat input box, the cursor stands behind it, not in front.
+  **An app you already made does not change by itself:** run `npm install @particle-academy/react-fancy@latest` there.
+
 ## [1.1.161] - 2026-12-31
 
 ### Fixed
