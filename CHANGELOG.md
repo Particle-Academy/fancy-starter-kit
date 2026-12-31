@@ -11,6 +11,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.1.161] - 2026-12-31
+
+### Fixed
+
+- react-fancy `>=6.39.4`: the Tab key no longer reaches fields in a closed accordion section, and a dropdown in a
+  horizontal menu opens with the keyboard and on a touch screen. **An app you already made does not change by
+  itself:** run `npm install @particle-academy/react-fancy@latest` there.
+
 ## [1.1.160] - 2026-12-30
 
 ### Changed
