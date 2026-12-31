@@ -11,6 +11,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.1.163] - 2026-12-31
+
+### Security
+
+- `spomky-labs/cbor-php` 3.5.2, which the passkey sign-in uses to read what a browser sends. Versions 3.5.0 and
+  3.5.1 can take seconds and a lot of memory on harmful data
+  ([GHSA-g5f9-xc77-6mhq](https://github.com/Spomky-Labs/cbor-php/security/advisories/GHSA-g5f9-xc77-6mhq)).
+  **An app you already made does not change by itself:** run `composer update spomky-labs/cbor-php` there.
+
 ## [1.1.162] - 2026-12-31
 
 ### Fixed
