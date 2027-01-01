@@ -11,6 +11,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.1.167] - 2027-01-01
+
+### Fixed
+
+- react-fancy `>=6.40.2`: a search field no longer tells a screen reader that a list is open when nothing was found, and
+  the description of a highlighted option is easier to read.
+  **An app you already made does not change by itself:** run `npm install @particle-academy/react-fancy@latest` there.
+
 ## [1.1.166] - 2027-01-01
 
 ### Fixed
