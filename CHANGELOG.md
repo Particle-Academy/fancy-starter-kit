@@ -11,6 +11,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.1.165] - 2027-01-01
+
+### Security
+
+- react-fancy `>=6.40.0`: text written as Markdown can no longer freeze or crash a page when it is nested very deeply.
+  Such text now shows as plain text. This matters when your app shows text that other people or an AI wrote.
+  **An app you already made does not change by itself:** run `npm install @particle-academy/react-fancy@latest` there.
+
 ## [1.1.164] - 2027-01-01
 
 ### Fixed
