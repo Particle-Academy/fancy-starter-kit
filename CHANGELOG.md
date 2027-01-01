@@ -11,6 +11,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.1.164] - 2027-01-01
+
+### Fixed
+
+- react-fancy `>=6.39.6`: in a search field with suggestions, a suggestion that matches what was typed reads as one
+  line, and the list closes when you leave the field with Tab.
+  **An app you already made does not change by itself:** run `npm install @particle-academy/react-fancy@latest` there.
+
 ## [1.1.163] - 2026-12-31
 
 ### Security
